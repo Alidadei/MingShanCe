@@ -1,11 +1,11 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-26T20:52:33+08:00",
-  "forDate": "2026-11-26",
+  "generatedAt": "2026-11-27T20:46:49+08:00",
+  "forDate": "2026-11-27",
   "week": 48,
   "weekendOf": "2026-11-28",
   "holiday": null,
-  "weatherEnabled": true,
+  "weatherEnabled": false,
   "source": "github-actions",
   "seasonal": [
     {
@@ -17,9 +17,9 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 5.0,
-      "reason": "周末晴，云海正当时",
-      "score": 27.41,
-      "weather": "晴，降水概率 0%，山顶夜温约 -14°C"
+      "reason": "11 月正当时：云海最佳观赏期，风景评分 5.0",
+      "score": 21.17,
+      "weather": null
     },
     {
       "id": "yushan",
@@ -30,22 +30,9 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 4.9,
-      "reason": "周末阴，云海正当时",
-      "score": 24.83,
-      "weather": "阴，降水概率 12%，山顶夜温约 -29°C"
-    },
-    {
-      "id": "maoershan",
-      "name": "猫儿山",
-      "emoji": "🐱",
-      "province": "广西 · 桂林",
-      "elevation": 2141,
-      "difficulty": 3,
-      "difficultyLabel": "进阶",
-      "scenery": 4.5,
-      "reason": "周末晴，云海正当时",
-      "score": 24.44,
-      "weather": "晴，降水概率 0%，山顶夜温约 -11°C"
+      "reason": "11 月正当时：云海最佳观赏期，风景评分 4.9",
+      "score": 19.07,
+      "weather": null
     },
     {
       "id": "sanqingshan",
@@ -56,22 +43,35 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.8,
-      "reason": "周末晴，云海正当时",
-      "score": 24.24,
-      "weather": "晴，降水概率 0%，山顶夜温约 -10°C"
+      "reason": "11 月正当时：云海最佳观赏期，风景评分 4.8",
+      "score": 19.0,
+      "weather": null
     },
     {
-      "id": "wutongshan",
-      "name": "梧桐山",
-      "emoji": "⛰️",
-      "province": "广东 · 深圳",
-      "elevation": 944,
+      "id": "xiangshan",
+      "name": "香山",
+      "emoji": "🍁",
+      "province": "北京 · 海淀",
+      "elevation": 575,
+      "difficulty": 1,
+      "difficultyLabel": "休闲",
+      "scenery": 4.3,
+      "reason": "11 月正当时：红叶最佳观赏期，风景评分 4.3",
+      "score": 17.95,
+      "weather": null
+    },
+    {
+      "id": "maoershan",
+      "name": "猫儿山",
+      "emoji": "🐱",
+      "province": "广西 · 桂林",
+      "elevation": 2141,
       "difficulty": 3,
       "difficultyLabel": "进阶",
-      "scenery": 4.0,
-      "reason": "周末阴，云海正当时",
-      "score": 23.37,
-      "weather": "阴，降水概率 0%，山顶夜温约 9°C"
+      "scenery": 4.5,
+      "reason": "11 月正当时：云海最佳观赏期，风景评分 4.5",
+      "score": 17.67,
+      "weather": null
     }
   ],
   "trending": [
@@ -84,9 +84,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末晴，降水概率仅 1%",
-      "score": 19.41,
-      "weather": "晴，降水概率 1%，山顶夜温约 -81°C"
+      "reason": "本周轮换入选 · 难度挑战 · 风景评分 5.0",
+      "score": 13.41,
+      "weather": null
     },
     {
       "id": "namjagbarwa",
@@ -97,9 +97,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末晴，降水概率仅 0%",
-      "score": 19.4,
-      "weather": "晴，降水概率 0%，山顶夜温约 -68°C"
+      "reason": "11 月是它的黄金季节，风景评分 5.0",
+      "score": 13.4,
+      "weather": null
     },
     {
       "id": "siguniangshan",
@@ -110,9 +110,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.9,
-      "reason": "周末晴，降水概率仅 0%",
-      "score": 19.11,
-      "weather": "晴，降水概率 0%，山顶夜温约 -57°C"
+      "reason": "本周轮换入选 · 难度挑战 · 风景评分 4.9",
+      "score": 13.11,
+      "weather": null
     },
     {
       "id": "fanjingshan",
@@ -123,9 +123,9 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.8,
-      "reason": "周末晴，降水概率仅 0%",
-      "score": 18.81,
-      "weather": "晴，降水概率 0%，山顶夜温约 -16°C"
+      "reason": "11 月是它的黄金季节，风景评分 4.8",
+      "score": 12.81,
+      "weather": null
     },
     {
       "id": "yuzhufeng",
@@ -136,25 +136,12 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.7,
-      "reason": "周末阴，降水概率仅 0%",
-      "score": 18.76,
-      "weather": "阴，降水概率 0%，山顶夜温约 -46°C"
+      "reason": "本周轮换入选 · 难度挑战 · 风景评分 4.7",
+      "score": 12.76,
+      "weather": null
     }
   ],
   "weekend": [
-    {
-      "id": "huangshan",
-      "name": "黄山",
-      "emoji": "🌊",
-      "province": "安徽 · 黄山市",
-      "elevation": 1864,
-      "difficulty": 4,
-      "difficultyLabel": "困难",
-      "scenery": 5.0,
-      "reason": "周末晴，降水概率 0%，山顶夜温约 -14°C，说走就走",
-      "score": 19.0,
-      "weather": "晴，降水概率 0%，山顶夜温约 -14°C"
-    },
     {
       "id": "gonggashan",
       "name": "贡嘎山",
@@ -164,35 +151,48 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末晴，降水概率 1%，山顶夜温约 -81°C，说走就走",
-      "score": 19.0,
-      "weather": "晴，降水概率 1%，山顶夜温约 -81°C"
+      "reason": "周末两天刚好走完（建议 8 天行程）",
+      "score": 15.0,
+      "weather": null
     },
     {
-      "id": "namjagbarwa",
-      "name": "南迦巴瓦峰",
+      "id": "siguniangshan",
+      "name": "四姑娘山大峰",
       "emoji": "🏔️",
-      "province": "西藏 · 林芝",
-      "elevation": 7782,
+      "province": "四川 · 阿坝",
+      "elevation": 5025,
       "difficulty": 5,
       "difficultyLabel": "挑战",
-      "scenery": 5.0,
-      "reason": "周末晴，降水概率 0%，山顶夜温约 -68°C，说走就走",
-      "score": 19.0,
-      "weather": "晴，降水概率 0%，山顶夜温约 -68°C"
+      "scenery": 4.9,
+      "reason": "周末两天刚好走完（建议 3 天行程）",
+      "score": 14.8,
+      "weather": null
     },
     {
-      "id": "taishan",
-      "name": "泰山",
-      "emoji": "🌄",
-      "province": "山东 · 泰安",
-      "elevation": 1545,
-      "difficulty": 3,
-      "difficultyLabel": "进阶",
+      "id": "yushan",
+      "name": "玉山",
+      "emoji": "⛰️",
+      "province": "台湾 · 南投/嘉义",
+      "elevation": 3952,
+      "difficulty": 4,
+      "difficultyLabel": "困难",
       "scenery": 4.9,
-      "reason": "周末大致晴，降水概率 0%，山顶夜温约 -16°C，说走就走",
-      "score": 18.8,
-      "weather": "大致晴，降水概率 0%，山顶夜温约 -16°C"
+      "reason": "周末两天刚好走完（建议 2 天行程）",
+      "score": 14.8,
+      "weather": null
+    },
+    {
+      "id": "bogda",
+      "name": "博格达峰",
+      "emoji": "🏔️",
+      "province": "新疆 · 昌吉",
+      "elevation": 5445,
+      "difficulty": 5,
+      "difficultyLabel": "挑战",
+      "scenery": 4.9,
+      "reason": "周末两天刚好走完（建议 5 天行程）",
+      "score": 14.8,
+      "weather": null
     }
   ]
 }
