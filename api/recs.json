@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-29T20:12:06+08:00",
-  "forDate": "2026-11-29",
-  "week": 48,
+  "generatedAt": "2026-11-30T21:59:37+08:00",
+  "forDate": "2026-11-30",
+  "week": 49,
   "weekendOf": "2026-12-05",
   "holiday": null,
   "weatherEnabled": true,
@@ -17,22 +17,9 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 5.0,
-      "reason": "周末阴，云海正当时",
-      "score": 27.74,
-      "weather": "阴，降水概率 14%，山顶夜温约 -3°C"
-    },
-    {
-      "id": "yushan",
-      "name": "玉山",
-      "emoji": "⛰️",
-      "province": "台湾 · 南投/嘉义",
-      "elevation": 3952,
-      "difficulty": 4,
-      "difficultyLabel": "困难",
-      "scenery": 4.9,
-      "reason": "周末雾，云海正当时",
-      "score": 24.5,
-      "weather": "雾，降水概率 6%，山顶夜温约 -28°C"
+      "reason": "周末毛毛雨，云海正当时",
+      "score": 27.16,
+      "weather": "毛毛雨，降水概率 4%，山顶夜温约 -5°C"
     },
     {
       "id": "sanqingshan",
@@ -43,9 +30,9 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.8,
-      "reason": "周末阴，云海正当时",
-      "score": 24.34,
-      "weather": "阴，降水概率 8%，山顶夜温约 -2°C"
+      "reason": "周末毛毛雨，云海正当时",
+      "score": 24.95,
+      "weather": "毛毛雨，降水概率 4%，山顶夜温约 -3°C"
     },
     {
       "id": "fanjingshan",
@@ -56,26 +43,65 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.8,
-      "reason": "周末毛毛雨，降水概率仅 15%，山顶夜温约 -7°C",
-      "score": 22.55,
-      "weather": "毛毛雨，降水概率 15%，山顶夜温约 -7°C"
+      "reason": "周末毛毛雨，降水概率仅 12%，山顶夜温约 -7°C",
+      "score": 22.5,
+      "weather": "毛毛雨，降水概率 12%，山顶夜温约 -7°C"
     },
     {
-      "id": "namjagbarwa",
-      "name": "南迦巴瓦峰",
+      "id": "cangshan",
+      "name": "苍山",
       "emoji": "🏔️",
-      "province": "西藏 · 林芝",
-      "elevation": 7782,
-      "difficulty": 5,
-      "difficultyLabel": "挑战",
-      "scenery": 5.0,
-      "reason": "周末小雪，降水概率仅 24%，山顶夜温约 -70°C",
-      "score": 22.13,
-      "weather": "小雪，降水概率 24%，山顶夜温约 -70°C"
+      "province": "云南 · 大理",
+      "elevation": 4122,
+      "difficulty": 3,
+      "difficultyLabel": "进阶",
+      "scenery": 4.7,
+      "reason": "周末雾，降水概率仅 0%，山顶夜温约 -31°C",
+      "score": 22.14,
+      "weather": "雾，降水概率 0%，山顶夜温约 -31°C"
+    },
+    {
+      "id": "putuoshan",
+      "name": "普陀山",
+      "emoji": "🙏",
+      "province": "浙江 · 舟山",
+      "elevation": 291,
+      "difficulty": 1,
+      "difficultyLabel": "休闲",
+      "scenery": 4.6,
+      "reason": "周末毛毛雨，降水概率仅 8%，山顶夜温约 18°C",
+      "score": 21.73,
+      "weather": "毛毛雨，降水概率 8%，山顶夜温约 18°C"
     }
   ],
   "trending": [
     {
+      "id": "huangshan",
+      "name": "黄山",
+      "emoji": "🌊",
+      "province": "安徽 · 黄山市",
+      "elevation": 1864,
+      "difficulty": 4,
+      "difficultyLabel": "困难",
+      "scenery": 5.0,
+      "reason": "周末毛毛雨，降水概率仅 4%",
+      "score": 19.14,
+      "weather": "毛毛雨，降水概率 4%，山顶夜温约 -5°C"
+    },
+    {
+      "id": "cangshan",
+      "name": "苍山",
+      "emoji": "🏔️",
+      "province": "云南 · 大理",
+      "elevation": 4122,
+      "difficulty": 3,
+      "difficultyLabel": "进阶",
+      "scenery": 4.7,
+      "reason": "周末雾，降水概率仅 0%",
+      "score": 18.76,
+      "weather": "雾，降水概率 0%，山顶夜温约 -31°C"
+    },
+    {
       "id": "gonggashan",
       "name": "贡嘎山",
       "emoji": "🏔️",
@@ -84,22 +110,22 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末小雪，降水概率仅 2%",
-      "score": 19.41,
-      "weather": "小雪，降水概率 2%，山顶夜温约 -78°C"
+      "reason": "周末大致晴，降水概率仅 4%",
+      "score": 18.7,
+      "weather": "大致晴，降水概率 4%，山顶夜温约 -78°C"
     },
     {
-      "id": "namjagbarwa",
-      "name": "南迦巴瓦峰",
-      "emoji": "🏔️",
-      "province": "西藏 · 林芝",
-      "elevation": 7782,
-      "difficulty": 5,
-      "difficultyLabel": "挑战",
-      "scenery": 5.0,
-      "reason": "周末小雪，降水概率仅 24%",
-      "score": 19.4,
-      "weather": "小雪，降水概率 24%，山顶夜温约 -70°C"
+      "id": "wugongshan",
+      "name": "武功山",
+      "emoji": "⛺",
+      "province": "江西 · 萍乡",
+      "elevation": 1918,
+      "difficulty": 3,
+      "difficultyLabel": "进阶",
+      "scenery": 4.7,
+      "reason": "周末毛毛雨，降水概率仅 4%",
+      "score": 18.51,
+      "weather": "毛毛雨，降水概率 4%，山顶夜温约 -2°C"
     },
     {
       "id": "siguniangshan",
@@ -110,39 +136,26 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.9,
-      "reason": "周末大致晴，降水概率仅 0%",
-      "score": 19.11,
-      "weather": "大致晴，降水概率 0%，山顶夜温约 -52°C"
-    },
-    {
-      "id": "fanjingshan",
-      "name": "梵净山",
-      "emoji": "🛕",
-      "province": "贵州 · 铜仁",
-      "elevation": 2572,
-      "difficulty": 3,
-      "difficultyLabel": "进阶",
-      "scenery": 4.8,
-      "reason": "周末毛毛雨，降水概率仅 15%",
-      "score": 18.81,
-      "weather": "毛毛雨，降水概率 15%，山顶夜温约 -7°C"
-    },
-    {
-      "id": "yuzhufeng",
-      "name": "玉珠峰",
-      "emoji": "🏔️",
-      "province": "青海 · 格尔木",
-      "elevation": 6178,
-      "difficulty": 5,
-      "difficultyLabel": "挑战",
-      "scenery": 4.7,
-      "reason": "周末阴，降水概率仅 11%",
-      "score": 18.76,
-      "weather": "阴，降水概率 11%，山顶夜温约 -46°C"
+      "reason": "周末多云，降水概率仅 2%",
+      "score": 18.4,
+      "weather": "多云，降水概率 2%，山顶夜温约 -51°C"
     }
   ],
   "weekend": [
     {
+      "id": "huangshan",
+      "name": "黄山",
+      "emoji": "🌊",
+      "province": "安徽 · 黄山市",
+      "elevation": 1864,
+      "difficulty": 4,
+      "difficultyLabel": "困难",
+      "scenery": 5.0,
+      "reason": "周末毛毛雨，降水概率 4%，山顶夜温约 -5°C，说走就走",
+      "score": 19.0,
+      "weather": "毛毛雨，降水概率 4%，山顶夜温约 -5°C"
+    },
+    {
       "id": "gonggashan",
       "name": "贡嘎山",
       "emoji": "🏔️",
@@ -151,9 +164,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末两天刚好走完（建议 8 天行程）",
-      "score": 24.0,
-      "weather": "小雪，降水概率 2%，山顶夜温约 -78°C"
+      "reason": "周末大致晴，降水概率 4%，山顶夜温约 -78°C，说走就走",
+      "score": 19.0,
+      "weather": "大致晴，降水概率 4%，山顶夜温约 -78°C"
     },
     {
       "id": "siguniangshan",
@@ -164,22 +177,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.9,
-      "reason": "周末两天刚好走完（建议 3 天行程）",
-      "score": 23.8,
-      "weather": "大致晴，降水概率 0%，山顶夜温约 -52°C"
-    },
-    {
-      "id": "yushan",
-      "name": "玉山",
-      "emoji": "⛰️",
-      "province": "台湾 · 南投/嘉义",
-      "elevation": 3952,
-      "difficulty": 4,
-      "difficultyLabel": "困难",
-      "scenery": 4.9,
-      "reason": "周末两天刚好走完（建议 2 天行程）",
-      "score": 23.8,
-      "weather": "雾，降水概率 6%，山顶夜温约 -28°C"
+      "reason": "周末多云，降水概率 2%，山顶夜温约 -51°C，说走就走",
+      "score": 18.8,
+      "weather": "多云，降水概率 2%，山顶夜温约 -51°C"
     },
     {
       "id": "bogda",
@@ -190,9 +190,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.9,
-      "reason": "周末两天刚好走完（建议 5 天行程）",
-      "score": 23.8,
-      "weather": "雾，降水概率 1%，山顶夜温约 -45°C"
+      "reason": "周末雾，降水概率 0%，山顶夜温约 -46°C，说走就走",
+      "score": 18.8,
+      "weather": "雾，降水概率 0%，山顶夜温约 -46°C"
     }
   ]
 }
