@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T18:28:52+08:00",
-  "forDate": "2026-12-23",
+  "generatedAt": "2026-12-24T18:42:00+08:00",
+  "forDate": "2026-12-24",
   "week": 52,
   "weekendOf": "2026-12-26",
   "holiday": null,
@@ -17,9 +17,9 @@
       "difficulty": 2,
       "difficultyLabel": "轻松",
       "scenery": 4.7,
-      "reason": "周末大致晴，降水概率仅 0%，山顶夜温约 -27°C",
-      "score": 22.03,
-      "weather": "大致晴，降水概率 0%，山顶夜温约 -27°C"
+      "reason": "周末晴，降水概率仅 0%，山顶夜温约 -27°C",
+      "score": 22.32,
+      "weather": "晴，降水概率 0%，山顶夜温约 -27°C"
     },
     {
       "id": "hengshan_s",
@@ -30,9 +30,9 @@
       "difficulty": 2,
       "difficultyLabel": "轻松",
       "scenery": 4.5,
-      "reason": "周末多云，降水概率仅 0%，山顶夜温约 -13°C",
-      "score": 21.78,
-      "weather": "多云，降水概率 0%，山顶夜温约 -13°C"
+      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -13°C",
+      "score": 21.54,
+      "weather": "阴，降水概率 0%，山顶夜温约 -13°C"
     },
     {
       "id": "maoershan",
@@ -43,22 +43,9 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.5,
-      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -21°C",
-      "score": 21.58,
-      "weather": "阴，降水概率 0%，山顶夜温约 -21°C"
-    },
-    {
-      "id": "jinfoshan",
-      "name": "金佛山",
-      "emoji": "🏔️",
-      "province": "重庆 · 南川",
-      "elevation": 2251,
-      "difficulty": 2,
-      "difficultyLabel": "轻松",
-      "scenery": 4.4,
-      "reason": "周末小雪，降水概率仅 27%，山顶夜温约 -19°C",
-      "score": 20.91,
-      "weather": "小雪，降水概率 27%，山顶夜温约 -19°C"
+      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -22°C",
+      "score": 21.24,
+      "weather": "阴，降水概率 0%，山顶夜温约 -22°C"
     },
     {
       "id": "wuzhishan",
@@ -69,9 +56,22 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 4.4,
-      "reason": "周末毛毛雨，降水概率仅 27%，山顶夜温约 -3°C",
-      "score": 20.82,
-      "weather": "毛毛雨，降水概率 27%，山顶夜温约 -3°C"
+      "reason": "周末毛毛雨，降水概率仅 16%，山顶夜温约 -3°C",
+      "score": 21.16,
+      "weather": "毛毛雨，降水概率 16%，山顶夜温约 -3°C"
+    },
+    {
+      "id": "wutongshan",
+      "name": "梧桐山",
+      "emoji": "⛰️",
+      "province": "广东 · 深圳",
+      "elevation": 944,
+      "difficulty": 3,
+      "difficultyLabel": "进阶",
+      "scenery": 4.0,
+      "reason": "周末阴，降水概率仅 0%，山顶夜温约 0°C",
+      "score": 20.9,
+      "weather": "阴，降水概率 0%，山顶夜温约 0°C"
     }
   ],
   "trending": [
@@ -84,9 +84,9 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.9,
-      "reason": "周末多云，降水概率仅 0%",
+      "reason": "周末大致晴，降水概率仅 0%",
       "score": 18.94,
-      "weather": "多云，降水概率 0%，山顶夜温约 -50°C"
+      "weather": "大致晴，降水概率 0%，山顶夜温约 -49°C"
     },
     {
       "id": "siguniangshan",
@@ -97,9 +97,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.9,
-      "reason": "周末小雪，降水概率仅 4%",
+      "reason": "周末阴，降水概率仅 4%",
       "score": 18.67,
-      "weather": "小雪，降水概率 4%，山顶夜温约 -54°C"
+      "weather": "阴，降水概率 4%，山顶夜温约 -54°C"
     },
     {
       "id": "gonggashan",
@@ -110,9 +110,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末阴，降水概率仅 0%",
+      "reason": "周末多云，降水概率仅 0%",
       "score": 18.4,
-      "weather": "阴，降水概率 0%，山顶夜温约 -74°C"
+      "weather": "多云，降水概率 0%，山顶夜温约 -74°C"
     },
     {
       "id": "huangshan",
@@ -123,9 +123,9 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 5.0,
-      "reason": "周末大致晴，降水概率仅 0%",
+      "reason": "周末晴，降水概率仅 0%",
       "score": 18.36,
-      "weather": "大致晴，降水概率 0%，山顶夜温约 -28°C"
+      "weather": "晴，降水概率 0%，山顶夜温约 -28°C"
     },
     {
       "id": "habaxueshan",
@@ -136,9 +136,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 4.7,
-      "reason": "周末阴，降水概率仅 0%",
+      "reason": "周末多云，降水概率仅 0%",
       "score": 18.3,
-      "weather": "阴，降水概率 0%，山顶夜温约 -43°C"
+      "weather": "多云，降水概率 0%，山顶夜温约 -43°C"
     }
   ],
   "weekend": [
@@ -151,9 +151,9 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 5.0,
-      "reason": "周末大致晴，降水概率 0%，山顶夜温约 -28°C，说走就走",
+      "reason": "周末晴，降水概率 0%，山顶夜温约 -28°C，说走就走",
       "score": 19.0,
-      "weather": "大致晴，降水概率 0%，山顶夜温约 -28°C"
+      "weather": "晴，降水概率 0%，山顶夜温约 -28°C"
     },
     {
       "id": "gonggashan",
@@ -164,9 +164,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末阴，降水概率 0%，山顶夜温约 -74°C，说走就走",
+      "reason": "周末多云，降水概率 0%，山顶夜温约 -74°C，说走就走",
       "score": 19.0,
-      "weather": "阴，降水概率 0%，山顶夜温约 -74°C"
+      "weather": "多云，降水概率 0%，山顶夜温约 -74°C"
     },
     {
       "id": "namjagbarwa",
@@ -177,9 +177,9 @@
       "difficulty": 5,
       "difficultyLabel": "挑战",
       "scenery": 5.0,
-      "reason": "周末雾，降水概率 0%，山顶夜温约 -67°C，说走就走",
+      "reason": "周末雾，降水概率 0%，山顶夜温约 -66°C，说走就走",
       "score": 19.0,
-      "weather": "雾，降水概率 0%，山顶夜温约 -67°C"
+      "weather": "雾，降水概率 0%，山顶夜温约 -66°C"
     },
     {
       "id": "taishan",
@@ -190,9 +190,9 @@
       "difficulty": 3,
       "difficultyLabel": "进阶",
       "scenery": 4.9,
-      "reason": "周末晴，降水概率 0%，山顶夜温约 -29°C，说走就走",
+      "reason": "周末晴，降水概率 0%，山顶夜温约 -28°C，说走就走",
       "score": 18.8,
-      "weather": "晴，降水概率 0%，山顶夜温约 -29°C"
+      "weather": "晴，降水概率 0%，山顶夜温约 -28°C"
     }
   ]
 }
