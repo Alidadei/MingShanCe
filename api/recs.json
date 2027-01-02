@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T19:27:47+08:00",
-  "forDate": "2027-01-01",
+  "generatedAt": "2027-01-02T18:36:55+08:00",
+  "forDate": "2027-01-02",
   "week": 53,
   "weekendOf": "2027-01-02",
   "holiday": "元旦进行中",
@@ -17,22 +17,9 @@
       "difficulty": 2,
       "difficultyLabel": "轻松",
       "scenery": 4.7,
-      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -22°C",
-      "score": 22.2,
-      "weather": "阴，降水概率 0%，山顶夜温约 -22°C"
-    },
-    {
-      "id": "hengshan_s",
-      "name": "衡山",
-      "emoji": "🕯️",
-      "province": "湖南 · 衡阳",
-      "elevation": 1300,
-      "difficulty": 2,
-      "difficultyLabel": "轻松",
-      "scenery": 4.5,
-      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -11°C",
-      "score": 21.85,
-      "weather": "阴，降水概率 0%，山顶夜温约 -11°C"
+      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -23°C",
+      "score": 21.91,
+      "weather": "阴，降水概率 0%，山顶夜温约 -23°C"
     },
     {
       "id": "wuzhishan",
@@ -43,22 +30,22 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 4.4,
-      "reason": "周末毛毛雨，降水概率仅 2%，山顶夜温约 0°C",
-      "score": 21.54,
-      "weather": "毛毛雨，降水概率 2%，山顶夜温约 0°C"
+      "reason": "周末毛毛雨，降水概率仅 8%，山顶夜温约 1°C",
+      "score": 21.3,
+      "weather": "毛毛雨，降水概率 8%，山顶夜温约 1°C"
     },
     {
-      "id": "baiyunshan",
-      "name": "白云山",
-      "emoji": "🌿",
-      "province": "广东 · 广州",
-      "elevation": 382,
-      "difficulty": 1,
-      "difficultyLabel": "休闲",
-      "scenery": 4.1,
-      "reason": "周末阴，降水概率仅 0%，山顶夜温约 6°C",
-      "score": 21.2,
-      "weather": "阴，降水概率 0%，山顶夜温约 6°C"
+      "id": "hengshan_s",
+      "name": "衡山",
+      "emoji": "🕯️",
+      "province": "湖南 · 衡阳",
+      "elevation": 1300,
+      "difficulty": 2,
+      "difficultyLabel": "轻松",
+      "scenery": 4.5,
+      "reason": "周末阴，降水概率仅 0%，山顶夜温约 -10°C",
+      "score": 21.09,
+      "weather": "阴，降水概率 0%，山顶夜温约 -10°C"
     },
     {
       "id": "wutongshan",
@@ -70,8 +57,21 @@
       "difficultyLabel": "进阶",
       "scenery": 4.0,
       "reason": "周末阴，降水概率仅 2%，山顶夜温约 4°C",
-      "score": 20.64,
+      "score": 20.87,
       "weather": "阴，降水概率 2%，山顶夜温约 4°C"
+    },
+    {
+      "id": "baiyunshan",
+      "name": "白云山",
+      "emoji": "🌿",
+      "province": "广东 · 广州",
+      "elevation": 382,
+      "difficulty": 1,
+      "difficultyLabel": "休闲",
+      "scenery": 4.1,
+      "reason": "周末阴，降水概率仅 10%，山顶夜温约 6°C",
+      "score": 20.48,
+      "weather": "阴，降水概率 10%，山顶夜温约 6°C"
     }
   ],
   "trending": [
@@ -84,9 +84,9 @@
       "difficulty": 4,
       "difficultyLabel": "困难",
       "scenery": 5.0,
-      "reason": "周末晴，降水概率仅 0%",
+      "reason": "周末大致晴，降水概率仅 0%",
       "score": 19.08,
-      "weather": "晴，降水概率 0%，山顶夜温约 -24°C"
+      "weather": "大致晴，降水概率 0%，山顶夜温约 -24°C"
     },
     {
       "id": "cangshan",
@@ -110,9 +110,9 @@
       "difficulty": 2,
       "difficultyLabel": "轻松",
       "scenery": 4.8,
-      "reason": "周末阴，降水概率仅 10%",
+      "reason": "周末小雪，降水概率仅 25%",
       "score": 18.67,
-      "weather": "阴，降水概率 10%，山顶夜温约 -10°C"
+      "weather": "小雪，降水概率 25%，山顶夜温约 -11°C"
     },
     {
       "id": "yuzhufeng",
@@ -125,20 +125,20 @@
       "scenery": 4.7,
       "reason": "周末阴，降水概率仅 2%",
       "score": 18.61,
-      "weather": "阴，降水概率 2%，山顶夜温约 -55°C"
+      "weather": "阴，降水概率 2%，山顶夜温约 -56°C"
     },
     {
-      "id": "fanjingshan",
-      "name": "梵净山",
-      "emoji": "🛕",
-      "province": "贵州 · 铜仁",
-      "elevation": 2572,
+      "id": "taishan",
+      "name": "泰山",
+      "emoji": "🌄",
+      "province": "山东 · 泰安",
+      "elevation": 1545,
       "difficulty": 3,
       "difficultyLabel": "进阶",
-      "scenery": 4.8,
-      "reason": "周末阴，降水概率仅 24%",
-      "score": 18.51,
-      "weather": "阴，降水概率 24%，山顶夜温约 -24°C"
+      "scenery": 4.9,
+      "reason": "周末晴，降水概率仅 0%",
+      "score": 18.27,
+      "weather": "晴，降水概率 0%，山顶夜温约 -24°C"
     }
   ],
   "weekend": [
@@ -153,7 +153,7 @@
       "scenery": 4.9,
       "reason": "周末两天刚好走完（建议 5 天行程）",
       "score": 23.8,
-      "weather": "晴，降水概率 0%，山顶夜温约 -51°C"
+      "weather": "大致晴，降水概率 0%，山顶夜温约 -52°C"
     },
     {
       "id": "sanqingshan",
@@ -166,7 +166,7 @@
       "scenery": 4.8,
       "reason": "周末两天刚好走完（建议 2 天行程）",
       "score": 23.6,
-      "weather": "多云，降水概率 0%，山顶夜温约 -18°C"
+      "weather": "阴，降水概率 0%，山顶夜温约 -19°C"
     },
     {
       "id": "wugongshan",
@@ -192,7 +192,7 @@
       "scenery": 4.7,
       "reason": "周末两天刚好走完（建议 2 天行程）",
       "score": 23.4,
-      "weather": "晴，降水概率 0%，山顶夜温约 -16°C"
+      "weather": "大致晴，降水概率 0%，山顶夜温约 -16°C"
     }
   ]
 }
